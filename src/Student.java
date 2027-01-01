@@ -21,13 +21,11 @@ public class Student implements Comparable<Student> {
         return gpa;
     }
 
-    // сравниваем по GPA: нужно для sort() и MyMinHeap
     @Override
     public int compareTo(Student other) {
         return Double.compare(this.gpa, other.gpa);
     }
 
-    // нужно для indexOf, lastIndexOf и exists
     @Override
     public boolean equals(Object o) {
         if (this == o) return true;
